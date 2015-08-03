@@ -1,4 +1,4 @@
-Welcome to the "oldmoviewithfriends" wiki!
+## Welcome to the "oldmoviewithfriends" wiki!
 
 * Features
 * Technology
