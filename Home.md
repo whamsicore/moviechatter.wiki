@@ -1,6 +1,6 @@
 Welcome to the "oldmoviewithfriends" wiki!
 
-* Key Features
+* Features
 * Technology
 * Todo
 
