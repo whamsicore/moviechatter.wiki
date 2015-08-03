@@ -1,6 +1,5 @@
 ## Welcome to the "oldmoviewithfriends" wiki!
 
-* Features
-* Technology
-* Todo
-
+* [Features](https://github.com/whamsicore/oldmoviewithfriends/wiki/Features)
+* [Technology](https://github.com/whamsicore/oldmoviewithfriends/wiki/Technology)
+* [Todo](https://github.com/whamsicore/oldmoviewithfriends/wiki/Todo)
