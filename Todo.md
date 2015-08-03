@@ -1,9 +1,9 @@
 ## Research
 > What do we need to learn to proceed?
-* Angular, etc...
-* Copyright of old movies
-* How youtube embedding works. 
 * How to stream the same movie at multiple locations!
+* Facebook api for login and friend invites.
+* How youtube embedding works. 
+* Copyright of old movies.
 
 ## Coding
 > Let's start programming
