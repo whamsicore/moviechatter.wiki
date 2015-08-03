@@ -1,10 +1,11 @@
-## Home UI
-> Find a suitable movie.
-* Browse Theaters.
-* View showtimes.
-* View number of seats left. (enter to invite friends)
-
-## Theater UI
+## Play Movie (Theater)
 > Watch and interact with your friends.
-* Invite friends
-* Chat with friends
+* Play movie. Same location for all users.
+* Sync movie for all players.
+* Show next movie.
+
+## Interact
+* See who is watching. 
+* Chat with friends.
+* Invite friends.
+
