@@ -7,7 +7,12 @@
 
 ## Coding
 > Let's start programming
-* Setup MEAN stack server testing
+* Figure out how to start video at variable time
+* Setup Cron job to keep track of the location in the movie
+* Add login page (or MVP of username prompt at the beginning)
+* Display all usernames on the page
+
+
 
 ## Deployment
 > Let's get the site online
